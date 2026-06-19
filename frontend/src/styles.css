@@ -1,0 +1,536 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #2a221d;
+  background:
+    radial-gradient(circle at top, rgba(255, 200, 77, 0.22), transparent 36%),
+    linear-gradient(180deg, #fff7ef 0%, #fffdf8 52%, #f5ede6 100%);
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page-shell {
+  padding: 20px 16px 96px;
+}
+
+.app-frame {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.public-header,
+.hero-card,
+.promotion-card,
+.detail-card,
+.login-card,
+.admin-card,
+.admin-form-card,
+.loading-card,
+.error-card,
+.empty-card,
+.install-banner,
+.stat-card {
+  border-radius: 28px;
+  box-shadow: 0 16px 40px rgba(101, 63, 39, 0.12);
+}
+
+.public-header {
+  position: sticky;
+  top: 12px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  background: rgba(255, 251, 244, 0.88);
+  backdrop-filter: blur(18px);
+}
+
+.brand-badge {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #dd3d26, #ff7f3f);
+  color: #fff7ef;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.brand-link {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.header-admin-link {
+  margin-left: auto;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #2a221d;
+  color: #fff7ef;
+  font-size: 0.92rem;
+}
+
+.public-main {
+  display: grid;
+  gap: 18px;
+}
+
+.hero-card {
+  overflow: hidden;
+  padding: 28px 24px;
+  background:
+    linear-gradient(135deg, rgba(255, 200, 77, 0.88), rgba(221, 61, 38, 0.92)),
+    #dd3d26;
+  color: #fffaf5;
+}
+
+.hero-card h1,
+.section-heading h1,
+.section-heading h2,
+.detail-content h1,
+.login-card h1,
+.admin-section h1 {
+  margin: 8px 0 10px;
+  line-height: 1.08;
+}
+
+.hero-card p:last-of-type,
+.detail-content p,
+.login-card p {
+  margin-top: 0;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.promotion-grid,
+.stats-grid,
+.admin-list {
+  display: grid;
+  gap: 16px;
+}
+
+.category-strip {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 2px;
+}
+
+.category-chip {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(42, 34, 29, 0.08);
+  font-weight: 700;
+}
+
+.category-chip.active {
+  background: #2a221d;
+  color: #fffaf5;
+}
+
+.promotion-card {
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.card-media {
+  position: relative;
+  min-height: 180px;
+  background: linear-gradient(135deg, #f4d594, #f7efe3);
+}
+
+.card-media img,
+.detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.offer-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #dd3d26;
+  color: #fffaf5;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.placeholder-media {
+  display: grid;
+  place-items: center;
+  min-height: 180px;
+  padding: 20px;
+  color: #6b5547;
+  text-align: center;
+  font-weight: 700;
+}
+
+.placeholder-media.large {
+  min-height: 320px;
+}
+
+.card-content,
+.detail-content,
+.login-card,
+.admin-card,
+.admin-form-card,
+.loading-card,
+.error-card,
+.empty-card,
+.install-banner,
+.stat-card {
+  padding: 20px;
+}
+
+.card-category,
+.muted-text {
+  margin: 0;
+  color: #725f54;
+}
+
+.price-block,
+.detail-prices {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 14px 0 18px;
+}
+
+.old-price {
+  color: #8d7465;
+  text-decoration: line-through;
+}
+
+.price-block strong,
+.detail-prices strong {
+  font-size: 1.7rem;
+  color: #dd3d26;
+}
+
+.card-actions,
+.inline-actions,
+.install-actions,
+.checkbox-row,
+.admin-card-header {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button,
+.ghost-button,
+.whatsapp-fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-button:disabled,
+.secondary-button:disabled,
+.ghost-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #dd3d26, #ff7f3f);
+  color: #fffaf5;
+}
+
+.secondary-button {
+  background: #f5ede6;
+  color: #2a221d;
+}
+
+.ghost-button {
+  background: transparent;
+  color: #5d3924;
+  border: 1px solid rgba(93, 57, 36, 0.18);
+}
+
+.danger-button {
+  color: #b12d1a;
+}
+
+.wide-button {
+  width: 100%;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.back-link {
+  color: #7b3723;
+  font-weight: 700;
+}
+
+.detail-card {
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.detail-image {
+  min-height: 320px;
+  background: linear-gradient(135deg, #f4d594, #f7efe3);
+}
+
+.image-preview-card {
+  margin-bottom: 16px;
+  padding: 18px;
+  border-radius: 20px;
+  background: #fff8ef;
+  border: 1px solid rgba(93, 57, 36, 0.1);
+}
+
+.image-preview-media {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-top: 12px;
+}
+
+.preview-placeholder {
+  min-height: 220px;
+  border-radius: 18px;
+  margin-top: 12px;
+}
+
+.login-shell {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+  width: min(100%, 420px);
+  background: rgba(255, 251, 244, 0.96);
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(93, 57, 36, 0.16);
+  border-radius: 16px;
+  background: #fffdf9;
+}
+
+.admin-shell {
+  display: grid;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f7efe8, #fffaf5);
+}
+
+.admin-sidebar {
+  display: grid;
+  gap: 20px;
+  padding: 24px 20px;
+  background: #2a221d;
+  color: #fffaf5;
+}
+
+.admin-nav {
+  display: grid;
+  gap: 8px;
+}
+
+.admin-store-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffc84d, #ffe29a);
+  color: #2a221d;
+  font-weight: 800;
+}
+
+.admin-link {
+  padding: 12px 14px;
+  border-radius: 14px;
+  color: rgba(255, 250, 245, 0.76);
+}
+
+.admin-link.active {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fffaf5;
+}
+
+.admin-main {
+  padding: 24px 16px 40px;
+}
+
+.admin-section {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.admin-card,
+.admin-form-card,
+.stat-card {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.status-pill {
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.status-pill.on {
+  background: rgba(44, 158, 83, 0.12);
+  color: #1f7a41;
+}
+
+.status-pill.off {
+  background: rgba(177, 45, 26, 0.1);
+  color: #b12d1a;
+}
+
+.loading-card,
+.error-card,
+.empty-card,
+.success-card {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.compact {
+  padding: 14px 16px;
+}
+
+.error-card {
+  color: #b12d1a;
+}
+
+.success-card {
+  border-radius: 18px;
+  color: #1f7a41;
+  padding: 16px;
+}
+
+.whatsapp-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  background: #14a44d;
+  color: #fffaf5;
+  box-shadow: 0 12px 30px rgba(20, 164, 77, 0.32);
+}
+
+.install-banner {
+  display: grid;
+  gap: 16px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+@media (min-width: 700px) {
+  .page-shell {
+    padding-inline: 24px;
+  }
+
+  .promotion-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .detail-card {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 920px) {
+  .admin-shell {
+    grid-template-columns: 290px 1fr;
+  }
+
+  .admin-sidebar {
+    min-height: 100vh;
+    position: sticky;
+    top: 0;
+  }
+
+  .promotion-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

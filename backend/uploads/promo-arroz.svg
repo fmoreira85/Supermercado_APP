@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#f7f1e6"/>
+  <rect x="60" y="60" width="1080" height="780" rx="44" fill="#fffaf3"/>
+  <ellipse cx="600" cy="772" rx="290" ry="52" fill="#e7ddcf"/>
+  <path d="M406 248h388l58 456H348z" fill="#f3e6cf"/>
+  <path d="M438 248h324l44 84H394z" fill="#dd3d26"/>
+  <path d="M446 346h308l38 306H408z" fill="#fff7eb"/>
+  <path d="M470 394h262l24 208H446z" fill="#f0e1c4"/>
+  <rect x="503" y="286" width="194" height="30" rx="15" fill="#ffd77c"/>
+  <text x="600" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#7b3723">ARROZ TIPO 1</text>
+  <text x="600" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="116" font-weight="800" fill="#dd3d26">5kg</text>
+  <text x="600" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#7b6a58">Branco selecionado</text>
+  <g fill="#fffdf8">
+    <ellipse cx="520" cy="670" rx="72" ry="28"/>
+    <ellipse cx="604" cy="680" rx="94" ry="31"/>
+    <ellipse cx="690" cy="668" rx="70" ry="26"/>
+  </g>
+</svg>
